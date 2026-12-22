@@ -34,6 +34,9 @@
 |[CVE-2026-64711](https://support.apple.com/en-us/128067#:~:text=CVE%2D2026%2D64711:%20Koh%20M.%20Nakagawa%20(@tsunek0h)%20of%20FFRI%20Security%2C%20Inc.)|macOS|Apple|macOS (NSColorPanel)|TCC bypass|
 |[CVE-2026-86909](https://support.apple.com/en-us/149035#:~:text=CVE%2D2026%2D86909:%20Koh%20M.%20Nakagawa%20(@tsunek0h)%20of%20FFRI%20Security%2C%20Inc.)|macOS|Apple|macOS (System Settings)|Gatekeeper bypass|
 |[CVE-2026-112428](https://support.apple.com/en-us/149521#:~:text=CVE%2D2026%2D112428:%20Koh%20M.%20Nakagawa%20(@tsunek0h)%20of%20FFRI%20Security%2C%20Inc.)|macOS|Apple|macOS (DesktopServices)|Gatekeeper bypass|
+|[CVE-2026-112450](https://support.apple.com/en-us/149521#:~:text=trace37labs%2C-,Koh%20M.%20Nakagawa%20(@tsunek0h),-%2C%20Meta)|macOS|Apple|macOS (ImageIO)|OOB write|
+|[CVE-2026-132420](https://support.apple.com/en-us/150143#:~:text=132420:-,Koh%20M.%20Nakagawa%20(@tsunek0h)%20of%20FFRI%20Security%2C%20Inc.,-%2C%20Luo)|macOS|Apple|macOS (Spotlight)|TCC bypass|
+|[CVE-2026-145415](https://support.apple.com/en-us/150143#:~:text=CVE%2D2026%2D145415:%20Piotr%20Jerzy%20Duszynski%2C%20Koh%20M.%20Nakagawa%20(@tsunek0h)%20of%20FFRI%20Security%2C%20Inc.)|macOS|Apple|macOS (BOM)|OOB read|
 
 ## CVE not assigned (but acknowledged)
 
